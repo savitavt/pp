@@ -1,3 +1,3 @@
 ## To Run
 
-`python -m app.main`
+`uvicorn app.main:app --reload --port 8001`
